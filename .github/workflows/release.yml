@@ -77,12 +77,6 @@ jobs:
       matrix:
         include:
           # See https://cibuildwheel.readthedocs.io/en/stable/options/#build-skip for more details.
-          - os: macos-26-intel
-            arch: x86_64
-            cibw_arch: "x86_64"
-          - os: macos-latest
-            arch: arm64
-            cibw_arch: "arm64"
           - os: windows-latest
             cibw_arch: "AMD64 ARM64"
           # Pinned: the first release on the Ubuntu 26.04 image behind ubuntu-latest failed to
