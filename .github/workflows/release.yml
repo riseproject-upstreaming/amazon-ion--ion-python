@@ -83,7 +83,7 @@ jobs:
           # Pinned: the first release on the Ubuntu 26.04 image behind ubuntu-latest failed to
           # build the i686 wheels, while ubuntu-24.04 built them for v0.15.0.
           - os: ubuntu-24.04
-            cibw_arch: "i686 x86_64 aarch64"
+            cibw_arch: "i686 x86_64 aarch64 riscv64"
 
     steps:
       - uses: actions/checkout@v5
